@@ -17,6 +17,7 @@ limitations under the License.
 ## Useful links: 
 * http://www.bluecloudsolutions.com/2015/10/08/mobile-app-dictionary/
 * https://devada.com/51-mobile-development-terms-you-need-to-know/
+* https://www.uber.com/ca/en/ride/how-it-works/
 
 # Glossary
 
