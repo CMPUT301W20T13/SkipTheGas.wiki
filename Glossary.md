@@ -1,21 +1,7 @@
 ## SkipTheGas
 A full application which allows for driver-passenger communication to schedule rides, track the start and end times of rides, calculate payments and search for rides in a database.
 
-## License
 
-Copyright [2020] [CMPUT301W20T13]
-
-Licensed under the Apache License, Version 2.0 (the "License");
-you may not use this file except in compliance with the License.
-You may obtain a copy of the License at
-
-    http://www.apache.org/licenses/LICENSE-2.0
-
-Unless required by applicable law or agreed to in writing, software
-distributed under the License is distributed on an "AS IS" BASIS,
-WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
-See the License for the specific language governing permissions and
-limitations under the License.
 
 ## People
 ### User
@@ -74,8 +60,24 @@ This screen shows Driver's username, email address, phone number and rating scor
 This screen will prompt the user to enter start location and end location.
 
 
+***
 
 
+## License
+
+Copyright [2020] [CMPUT301W20T13]
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
 
 ## Useful links: 
 * http://www.bluecloudsolutions.com/2015/10/08/mobile-app-dictionary/
