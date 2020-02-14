@@ -16,3 +16,8 @@
 
 ### Shoaib
 * Worked alongside Nan in creating the backlog of the user stories
+
+### Nan
+* Worked with Shoaib to implement the initial prototype of the product backlog in the GitHub Project Management tool
+* Used the user stories provided in the project description to create backlog items that would function as the initial requirements of the project
+* determined the rationale behind each backlog item as well as the story points, risk level and priority level for each item to be implemented
