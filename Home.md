@@ -6,7 +6,7 @@
 * Jun Li - HolaClubSandwich
 * Shoaib Siddiqui - shoal-3
 * Nan Ponnusamy - NanPsamy
-* Haonan Zhang - hz6
+* Haonan Zhang(Anthony) - hz6
 
 ## Introduction
 
