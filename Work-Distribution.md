@@ -8,4 +8,4 @@
 
 ### Jun
 * Glossary
-* GitHub wiki page setup
+* GitHub wiki page
