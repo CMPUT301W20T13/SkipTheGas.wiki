@@ -7,3 +7,8 @@
 * Shoaib Siddiqui - shoal-3
 * Nan Ponnusamy - NanPsamy
 * Haonan Zhang(Anthony) - hz6
+
+## Project Part 2 Deliverables
+* [Glossary](https://github.com/CMPUT301W20T13/SkipTheGas/wiki/Glossary)
+* [UML Diagram](https://github.com/CMPUT301W20T13/SkipTheGas/wiki/UML-Diagram)
+* [User Interface Mockups](https://github.com/CMPUT301W20T13/SkipTheGas/wiki/User-Interface-Mockups)
