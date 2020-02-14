@@ -1,1 +1,1 @@
-.![](https://github.com/CMPUT301W20T13/SkipTheGas/blob/master/Storyboarding/Project%20UML.jpeg)
+![](https://github.com/CMPUT301W20T13/SkipTheGas/blob/master/Docs/Project%20UML.jpeg)
