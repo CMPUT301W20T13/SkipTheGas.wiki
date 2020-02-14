@@ -9,3 +9,6 @@
 ### Jun
 * Glossary
 * GitHub wiki page
+
+### Shoaib
+* Worked alongside Nan in creating the backlog of the user stories
