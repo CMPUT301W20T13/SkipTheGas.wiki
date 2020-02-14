@@ -12,3 +12,4 @@
 * [Glossary](https://github.com/CMPUT301W20T13/SkipTheGas/wiki/Glossary)
 * [UML Diagram](https://github.com/CMPUT301W20T13/SkipTheGas/wiki/UML-Diagram)
 * [User Interface Mockups](https://github.com/CMPUT301W20T13/SkipTheGas/wiki/User-Interface-Mockups)
+* [User Stories](https://github.com/CMPUT301W20T13/SkipTheGas/wiki/User-Stories)
