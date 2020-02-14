@@ -58,7 +58,18 @@ This screen shows Rider's username, email address, phone number and QR bucks
 This screen shows Driver's username, email address, phone number and rating scores.
 ### Request Ride Screen
 This screen will prompt the user to enter start location and end location.
-
+### Ride Confirmed Screen
+Opened after driver selects Yes to accepting a ride request.
+### Your Driver Profile Screen
+Opened when your driver is matched and show you the driver username.
+### Request Ride Screen
+Opened when the "Request Ride" button is selected in your user profile.
+### Trip Feedback Screen
+Opens after a ride has been completed.
+### Payment Screen
+Opens when "Proceed To Payment" is selected.
+### Payment Accepted Screen
+Automatically brought up when driver scans the QR Code.
 
 ***
 
