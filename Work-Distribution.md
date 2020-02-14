@@ -1,4 +1,4 @@
 TBD
 
 Chris:
--Pair Programmed with Brighton on creating the Story Board from the user stories
+ 1. Pair Programmed with Brighton on creating the Story Board from the user stories
