@@ -84,3 +84,5 @@ limitations under the License.
 * https://devada.com/51-mobile-development-terms-you-need-to-know/
 * https://www.uber.com/ca/en/ride/how-it-works/
 
+## Reference
+* https://dictionary.cambridge.org
