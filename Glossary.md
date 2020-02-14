@@ -1,3 +1,8 @@
+## SkipTheGas
+A full application which allows for driver-passenger communication to schedule rides, track the start and end times of rides, calculate payments and search for rides in a database.
+
+## License
+
 Copyright [2020] [CMPUT301W20T13]
 
 Licensed under the Apache License, Version 2.0 (the "License");
@@ -12,6 +17,64 @@ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 See the License for the specific language governing permissions and
 limitations under the License.
 
+## People
+### User
+Any person or organization that uses SkipTheGas. A user can be a rider, a driver, or both.
+### Rider
+A user who uses this application to hire a ride.
+### Dirver
+A user who drives the car and uses this application to gives rider a ride.
+
+## Process
+### Account
+An arrangement with the app to keep your personal information there.
+### Sign up
+User to register or to create an account
+### Login
+logging in (or logging on, signing in, or signing on) is the process by which an individual gains access to the app system by identifying and authenticating themselves.
+### Notification
+A pop up message which alerts the user of information.
+### Request
+The act of a rider hiring the driver.
+### Accept Request
+The act of a driver accepting a rider's request.
+### Deny Request
+The act of rejecting a user's request.
+### Rating
+Thumbs up or down which indicates the quality of the ride.
+### QR code
+A machine-readable code consisting of an array of black and white squares, use it for payment in this app.
+
+## Car Status
+### Make
+The brand of the vehicle.
+### Color
+The color of the vehicle.
+### License Plate
+a sign affixed to a vehicle displaying a series of letters or numbers indicating that the vehicle has been registered with the province.
+
+## User Profile
+### Username
+A unique identifier which represent the user.
+### Email
+User's email address.
+### Phone Number
+User's phone number.
+### QR Bucks
+TBD
+
+## Views
+### Login Screen
+This screen allows the user to input there username and password to sign into the app.
+### Rider Profile Screen
+This screen shows Rider's username, email address, phone number and QR bucks
+### Driver Profile Screen
+This screen shows Driver's username, email address, phone number and rating scores.
+### Request Ride Screen
+This screen will prompt the user to enter start location and end location.
+
+
+
 
 
 ## Useful links: 
@@ -19,56 +82,3 @@ limitations under the License.
 * https://devada.com/51-mobile-development-terms-you-need-to-know/
 * https://www.uber.com/ca/en/ride/how-it-works/
 
-# Glossary
-
-Android Application Package file (APK) – A file format used to deliver mobile apps to Android devices for testing or distribution.
-
-App developer – A person that creates apps for mobile devices.
-
-Bugs – An error, flaw, failure, or fault in a mobile application.
-
-Debugging – The process of identifying, tracing, and removing bugs from a mobile application
-
-In-App Purchase (IAP) – The purchase of goods and services from an application on a mobile device.  In-app purchases allow developers to provide additional features and upgrades to an application for a profit.
-
-In-app messages – Are notifications displayed while the user is active within the app itself.  Not to be confused with push notifications.
-
-Location Based Services (LBS) – A service that utilizes a user’s geolocation to provide functionality.  Some services allow consumers to “check in” at restaurants, coffee shops, stores, and more.
-
-Platform – The hardware and software specifications required to develop and publish apps. The iOS platform is specified and maintained by Apple. The Android platform is specified and maintained by Google Play and Amazon.
-
-Push notification – Simple messages from apps installed on a device that alert the user with a message displayed on the home or lock screen.  Developers use push notifications for reminders, engagement, or to notify of an update.
-
-Resources – App files and images that define the layout of an app.  Icons, screenshots, buttons, background, etc.
-
-Wireframes – A blueprint or skeletal guide that represents the functionality and navigation of an app.
-
-QR code - a machine-readable code consisting of an array of black and white squares, typically used for storing URLs or other information for reading by the camera on a smartphone.
-
-User - Person who uses this application.
-
-Username - the name of the user.
-
-Rider - User who uses this application to hire a ride.
-
-Diver - User who uses this application to gives rider a ride.
-
-Account - an arrangement with the app to keep your personal information there.
-
-Password - a secret word or phrase that must be used to gain admission to something.
-
-Location - a particular place or position.
-
-License plate - a sign affixed to a vehicle displaying a series of letters or numbers indicating that the vehicle has been registered with the state.
-
-Sign up - Sign up means "to register; to create an account"
-
-Log in - logging in (or logging on, signing in, or signing on) is the process by which an individual gains access to the app system by identifying and authenticating themselves.
-
-Longitude - the angular distance of a place east or west of the meridian at Greenwich, England, or west of the standard meridian of a celestial object, usually expressed in degrees and minutes.
-
-Latitude - the angular distance of a place north or south of the earth's equator, or of a celestial object north or south of the celestial equator, usually expressed in degrees and minutes.
-
-Administrator - a person responsible for running the app.
-
-Priority Radar - showing the most important user first.
