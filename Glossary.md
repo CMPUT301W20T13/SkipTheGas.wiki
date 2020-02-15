@@ -72,7 +72,7 @@ Opens when "Proceed To Payment" is selected.
 Automatically brought up when driver scans the QR Code.
 
 
-## Relative Product
+## Related Product
 ### Uber
 * https://www.uber.com/ca/en/
 * popular ride-sharing service that facilitates rider and driver transactions.
