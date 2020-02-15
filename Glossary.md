@@ -71,6 +71,16 @@ Opens when "Proceed To Payment" is selected.
 ### Payment Accepted Screen
 Automatically brought up when driver scans the QR Code.
 
+
+## Relative Product
+### Uber
+* https://www.uber.com/ca/en/
+* popular ride-sharing service that facilitates rider and driver transactions.
+
+### Lyft
+* https://www.lyft.com
+* popular ride-sharing service that facilitates rider and driver transactions.
+
 ***
 
 
