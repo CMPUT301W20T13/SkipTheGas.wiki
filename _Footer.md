@@ -1,1 +1,0 @@
-![](https://raw.githubusercontent.com/CMPUT301W20T13/SkipTheGas/master/Docs/UML-updated.jpeg)
