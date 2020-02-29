@@ -1,1 +1,1 @@
-![](https://github.com/CMPUT301W20T13/SkipTheGas/blob/master/Docs/UML%202nd.pdf)
+![](https://github.com/CMPUT301W20T13/SkipTheGas/blob/master/Docs/UML-updated.jpeg)
