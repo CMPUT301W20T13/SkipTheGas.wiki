@@ -16,4 +16,10 @@
 * [Work Distribution](https://github.com/CMPUT301W20T13/SkipTheGas/wiki/Part-2-Work-Distribution)
 
 ## Project Part 3 Deliverables
+* [User Interface]
+* [Database]
+* [Maps]
+* [Code Documentation]
+* [Test Cases]
+* [Completed User Stories]
 * [Work Distribution](https://github.com/CMPUT301W20T13/SkipTheGas/wiki/Part-3-Work-Distribution)
