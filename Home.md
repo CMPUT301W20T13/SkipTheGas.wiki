@@ -13,7 +13,7 @@
 * [UML Diagram](https://github.com/CMPUT301W20T13/SkipTheGas/wiki/UML-Diagram)
 * [User Interface Mockups](https://github.com/CMPUT301W20T13/SkipTheGas/wiki/User-Interface-Mockups)
 * [User Stories](https://github.com/CMPUT301W20T13/SkipTheGas/wiki/User-Stories)
-* [Work Distribution](https://github.com/CMPUT301W20T13/SkipTheGas/wiki/Work-Distribution)
+* [Work Distribution](https://github.com/CMPUT301W20T13/SkipTheGas/wiki/Part-2-Work-Distribution)
 
 ## Project Part 3 Deliverables
-* [Work Distribution]
+* [Work Distribution](https://github.com/CMPUT301W20T13/SkipTheGas/wiki/Part-3-Work-Distribution)
