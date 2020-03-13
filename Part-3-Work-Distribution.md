@@ -10,7 +10,9 @@
 * Created the storyboard for the mockups
 
 ### Haonan
-*
+* Building up the firebase Cloud Firestore for our app
+* Implement the login and sign up for an account in the app
+* 
 
 ### Jun
 *
