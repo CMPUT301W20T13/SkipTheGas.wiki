@@ -1,10 +1,6 @@
 ## Part 2
 
 ### Brighton
-* Designed and wrote the software for all activity screens and fragments excluding the map screens (.java files and .xml files)
-* Linked the activity screens and fragments to match the storyboard and allow seamless transitions within the application
-* Wrote and implemented JavaDocs by documenting (writing comments for) all activities and fragments' classes and public methods
-* Wrote intent tests for the UI
 * Used the Wireframing tool Balsamiq to create wireframes based on the requirements detailed in the user stories, and assembled them into a storyboard
 * Described the functionality of all parts of each of the 19 different wireframes of the UI, with details on how to navigate to/from each page
 
