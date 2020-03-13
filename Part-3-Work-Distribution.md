@@ -14,6 +14,7 @@
 * Implement the login and sign up for an account in the app
 * Set up the click-on-map selection of start and end of the ride
 * Implement the search location of start and end of the ride
+* Getting the user information from database and put it on the profile
 
 ### Jun
 *
