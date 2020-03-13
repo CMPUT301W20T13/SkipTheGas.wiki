@@ -10,9 +10,10 @@
 * Created the storyboard for the mockups
 
 ### Haonan
-* Building up the firebase Cloud Firestore for our app
+* Building up the firebase Cloud Firestore and set up the collection of user information and posted request
 * Implement the login and sign up for an account in the app
-* 
+* Set up the click-on-map selection of start and end of the ride
+* Implement the search location of start and end of the ride
 
 ### Jun
 *
