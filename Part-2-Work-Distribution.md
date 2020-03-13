@@ -6,9 +6,6 @@
 
 ### Chris
 * Pair Programmed with Brighton on creating the mockups from the user stories
-* Co-designed the activity screens for the frond-end portion of the application design
-* Wrote intent tests for the UI
-* Created the storyboard for the mockups
 
 ### Haonan
 * Object-Oriented Analysis and the UML diagram
