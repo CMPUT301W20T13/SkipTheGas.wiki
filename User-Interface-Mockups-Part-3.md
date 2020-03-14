@@ -51,6 +51,10 @@
 
 ***
 
+![](https://github.com/CMPUT301W20T13/SkipTheGas/blob/master/Storyboarding/Part_3_Wireframes/Your%20Ride%20Request%20-%20With%20Are%20You%20Sure%20You%20Want%20To%20Cancel_%20Fragment.png)
+
+***
+
 ![](https://github.com/CMPUT301W20T13/SkipTheGas/blob/master/Storyboarding/Part_3_Wireframes/Map%20Screen%20Driver.png)
 
 ***
@@ -71,23 +75,18 @@
 
 ***
 
-![](https://github.com/CMPUT301W20T13/SkipTheGas/blob/master/Storyboarding/Part_3_Wireframes/Welcome%20Screen.png)
+![](https://github.com/CMPUT301W20T13/SkipTheGas/blob/master/Storyboarding/Part_3_Wireframes/Make%20A%20Payment%20Screen.png)
 
 ***
 
-![](https://github.com/CMPUT301W20T13/SkipTheGas/blob/master/Storyboarding/Part_3_Wireframes/Welcome%20Screen.png)
+![](https://github.com/CMPUT301W20T13/SkipTheGas/blob/master/Storyboarding/Part_3_Wireframes/Payment%20Accepted%20Screen.png)
 
 ***
 
-![](https://github.com/CMPUT301W20T13/SkipTheGas/blob/master/Storyboarding/Part_3_Wireframes/Welcome%20Screen.png)
+![](https://github.com/CMPUT301W20T13/SkipTheGas/blob/master/Storyboarding/Part_3_Wireframes/Trip%20Feedback%20Screen.png)
 
 ***
 
-![](https://github.com/CMPUT301W20T13/SkipTheGas/blob/master/Storyboarding/Part_3_Wireframes/Welcome%20Screen.png)
+![](https://github.com/CMPUT301W20T13/SkipTheGas/blob/master/Storyboarding/Part_3_Wireframes/Trip%20Feedback%20Screen%20-%20With%20Driver%20Profile%20Fragment.png)
 
 ***
-
-![](https://github.com/CMPUT301W20T13/SkipTheGas/blob/master/Storyboarding/Part_3_Wireframes/Welcome%20Screen.png)
-
-***
-
