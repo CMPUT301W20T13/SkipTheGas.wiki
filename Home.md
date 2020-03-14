@@ -21,3 +21,4 @@
 * [Product Backlog](https://github.com/CMPUT301W20T13/SkipTheGas/projects/1)
 * [Storyboard Sequences](https://github.com/CMPUT301W20T13/SkipTheGas/wiki/User-Interface-Storyboard)
 * [User Interface Mockups](https://github.com/CMPUT301W20T13/SkipTheGas/wiki/User-Interface-Mockups-Part-3)
+* [TA Feedback](https://github.com/CMPUT301W20T13/SkipTheGas/wiki/TA-Feedback-Part-3)
