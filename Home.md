@@ -22,3 +22,5 @@
 * [Storyboard Sequences](https://github.com/CMPUT301W20T13/SkipTheGas/wiki/User-Interface-Storyboard)
 * [User Interface Mockups](https://github.com/CMPUT301W20T13/SkipTheGas/wiki/User-Interface-Mockups-Part-3)
 * [TA Feedback](https://github.com/CMPUT301W20T13/SkipTheGas/wiki/TA-Feedback-Part-3)
+* [JavaDoc](https://rawcdn.githack.com/CMPUT301W20T13/SkipTheGas/503c7c7589dce1786383d295614c4cd06d1ccde9/JavaDocs/index.html)
+
