@@ -20,7 +20,9 @@
 *
 
 ### Shoaib
-*
+* Implement google maps, markers, and line between start and end locations for the rider screen
+* Allowed the rider to receive a notification on their request acceptance
+* Helped with the driver active requests and acceptance of requests
 
 ### Nan
 *
