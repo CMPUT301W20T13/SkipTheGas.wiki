@@ -30,4 +30,9 @@
 * Helped with the driver active requests and acceptance of requests
 
 ### Nan
-*
+* Implemented google maps and relation functionality on Rider side
+* Implemented RiderActivity java class and calculated estimates for the ride request
+* Wrote intent tests for SignUpActivity and RiderActivity
+* Wrote java docs comments for java classes
+* Validation testing for parameters input in the SignUpActivity
+* Updated the product backlog to keep track of progress for Project Part 3
