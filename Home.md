@@ -18,6 +18,7 @@
 ## Project Part 3 Deliverables
 * [Work Distribution](https://github.com/CMPUT301W20T13/SkipTheGas/wiki/Part-3-Work-Distribution)
 * [Sprint Planning and Reviews](https://docs.google.com/document/d/1w3gOZK8eRfWL0hUeabIn-B8gfUHqiB21ZeRubX7ogHk/edit?usp=sharing)
+* [UML Diagram](https://github.com/CMPUT301W20T13/SkipTheGas/wiki/UML-Diagram)
 * [Product Backlog](https://github.com/CMPUT301W20T13/SkipTheGas/projects/1)
 * [Storyboard Sequences](https://github.com/CMPUT301W20T13/SkipTheGas/wiki/User-Interface-Storyboard)
 * [User Interface Mockups](https://github.com/CMPUT301W20T13/SkipTheGas/wiki/User-Interface-Mockups-Part-3)
