@@ -17,7 +17,12 @@
 * Getting the user information from database and put it on the profile
 
 ### Jun
-*
+* Implement google maps, Driver Drawer Activity, Accept Request and current location service.
+* Implement convert GeoPoint to address function
+* Dealing with GitHub making sure GitHub master branch has no errors
+* Implement Driver Accept Request Activity, Ride Custom class.
+* Helped with pulling data down from firebase.
+* Helped dealing with firebase problems
 
 ### Shoaib
 * Implement google maps, markers, and line between start and end locations for the rider screen
