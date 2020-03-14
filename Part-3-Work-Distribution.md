@@ -5,16 +5,17 @@
 * Wrote intent tests for the UI
 
 ### Chris
-* Co-designed the activity screens for the frond-end portion of the application design
+* Co-designed the activity screens for the front-end portion of the application design
 * Wrote intent tests for the UI
 * Created the storyboard for the mockups
 
 ### Haonan
 * Building up the firebase Cloud Firestore and set up the collection of user information and posted request
-* Implement the login and sign up for an account in the app
-* Set up the click-on-map selection of start and end of the ride
+* Implement the login(LogInActivity) and sign up(SignUpActivity) for an account in the app
+* Implement the click-on-map selection of start and end of the ride
 * Implement the search location of start and end of the ride
-* Getting the user information from database and put it on the profile
+* Getting the user information from the database and put it on the profile
+* Helped implement the line on the map between the marker of the start and the end
 
 ### Jun
 * Implement google maps, Driver Drawer Activity, Accept Request and current location service.
@@ -25,7 +26,7 @@
 * Helped dealing with firebase problems
 
 ### Shoaib
-* Implement google maps, markers, and line between start and end locations for the rider screen
+* Implement google maps, markers, and the line between start and end locations for the rider screen
 * Allowed the rider to receive a notification on their request acceptance
 * Helped with the driver active requests and acceptance of requests
 
