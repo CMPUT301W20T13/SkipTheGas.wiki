@@ -16,6 +16,7 @@
 * Implement the search location of start and end of the ride
 * Getting the user information from the database and put it on the profile
 * Helped implement the line on the map between the marker of the start and the end
+* Implement the rider rating for driver after finishing the request
 
 ### Jun
 * Implement google maps, Driver Drawer Activity, Accept Request and current location service.
