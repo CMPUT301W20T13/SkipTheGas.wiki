@@ -1,0 +1,21 @@
+### Brighton
+* Standardized UI designs to a more refined layout architecture
+* Fixed broken or poorly constrained .xml layouts
+* Assisted with notifications between rider and driver
+* Assisted with implementation of the "Complete" ride feature 
+* Assisted with the implementation of a hamburger menu for the Rider-side application
+
+### Chris
+* 
+
+### Haonan
+* 
+
+### Jun
+* 
+
+### Shoaib
+* 
+
+### Nan
+* 
