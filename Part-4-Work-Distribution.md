@@ -5,6 +5,7 @@
 * Designed the RiderTripProcess and DriverTripProcess screens
 * Assisted with implementation of the "Complete" ride feature 
 * Assisted with the implementation of a hamburger menu for the Rider-side application
+* Bug Fixes and Support
 
 ### Chris
 * 
