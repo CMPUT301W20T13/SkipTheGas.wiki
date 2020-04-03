@@ -21,7 +21,10 @@
 * 
 
 ### Shoaib
-* 
+* Current, Completed and Cancelled Requests for driver / rider
+* Driver and rider profile Editing
+* Helped with notifications
+* Bug fixes
 
 ### Nan
 * Implemented Rider's side drawer menu
