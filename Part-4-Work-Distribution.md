@@ -11,9 +11,11 @@
 * 
 
 ### Haonan (Anthony)
-* 
-* 
-*
+* worked with Jun on DriverTripProcessActivity/RiderTripProcessActivity. implemented riders/drivers phone call functionality
+* implemented the QR-code Scanner on the driver side
+* implemented, debugged and fixed QR-code generator on rider side
+* implemented the add tip on QR-code generator
+* set up the driver rating on the rider side so that rider can rate driver after
 
 ### Jun
 * 
