@@ -28,3 +28,4 @@
 ## Project Part 4 Deliverables
 * [Work Distribution](https://github.com/CMPUT301W20T13/SkipTheGas/wiki/Part-4-Work-Distribution)
 * [TA Feedback](https://github.com/CMPUT301W20T13/SkipTheGas/wiki/TA-Feedback-Part-4)
+* [User Interface Mockups Part4](https://github.com/CMPUT301W20T13/SkipTheGas/wiki/User-Interface-Mockups-Part-4)
