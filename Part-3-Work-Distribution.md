@@ -9,14 +9,14 @@
 * Wrote intent tests for the UI
 * Created the storyboard for the mockups
 
-### Haonan
-* Building up the firebase Cloud Firestore and set up the collection of user information and posted request
+### Haonan (Anthony)
+* Building up the firebase Cloud FireStore and set up the collection of user information and all of the request
 * Implement the login(LogInActivity) and sign up(SignUpActivity) for an account in the app
-* Implement the click-on-map selection of start and end of the ride
+* Implement the selection of start and end of the ride by clicking on the map
 * Implement the search location of start and end of the ride
 * Getting the user information from the database and put it on the profile
 * Helped implement the line on the map between the marker of the start and the end
-* Implement the rider rating for driver after finishing the request
+* Helped dealing with firebase problems
 
 ### Jun
 * Implement google maps, Driver Drawer Activity, Accept Request and current location service.
