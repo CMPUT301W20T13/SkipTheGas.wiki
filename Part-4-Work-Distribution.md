@@ -18,7 +18,13 @@
 * set up the driver rating on the rider side so that rider can rate driver after finishing the ride
 
 ### Jun
-* 
+* Implemented DriverTripProcess and RiderTripProcess.
+* Implemented both Driver and Rider notification with Shoaib and Brighton.
+* Debugged and helped fixed QR-code generator with Anthony.
+* Implemented add tips function with Anthony.
+* Implemented google map route function by using google direction api.
+* Implemented rider post request in rider hamburger menu.
+* Bug Fixes and Support
 
 ### Shoaib
 * Current, Completed and Cancelled Requests for driver / rider
