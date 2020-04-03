@@ -22,4 +22,5 @@
 * 
 
 ### Nan
-* 
+* Implemented Rider's side drawer menu
+* Wrote JavaDocs for added files and cleaned up code
