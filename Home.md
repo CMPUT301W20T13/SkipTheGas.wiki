@@ -28,6 +28,7 @@
 ## Project Part 4 Deliverables
 * [Work Distribution](https://github.com/CMPUT301W20T13/SkipTheGas/wiki/Part-4-Work-Distribution)
 * [TA Feedback](https://github.com/CMPUT301W20T13/SkipTheGas/wiki/TA-Feedback-Part-4)
+* [Code Base of Prototype](https://github.com/CMPUT301W20T13/SkipTheGas/tree/master/SkipTheGas/app/src/main/java/com/example/skipthegas)
 * [Product Backlog](https://github.com/CMPUT301W20T13/SkipTheGas/projects/1)
 * [User Interface Mockups Part4](https://github.com/CMPUT301W20T13/SkipTheGas/wiki/User-Interface-Mockups-Part-4)
 * [Storyboard Sequences](https://github.com/CMPUT301W20T13/SkipTheGas/wiki/User-Interface-Storyboard)
