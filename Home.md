@@ -25,3 +25,5 @@
 * [TA Feedback](https://github.com/CMPUT301W20T13/SkipTheGas/wiki/TA-Feedback-Part-3)
 * [JavaDoc](https://rawcdn.githack.com/CMPUT301W20T13/SkipTheGas/503c7c7589dce1786383d295614c4cd06d1ccde9/JavaDocs/index.html)
 
+## Project Part 4 Deliverables
+* [Work Distribution](https://github.com/CMPUT301W20T13/SkipTheGas/wiki/Part-4-Work-Distribution)
