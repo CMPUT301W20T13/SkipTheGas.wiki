@@ -33,6 +33,7 @@
 * [JavaDocs](https://rawcdn.githack.com/CMPUT301W20T13/SkipTheGas/8ea9d8cca735f084a4a616970df54d880ec5492d/JavaDocsPart4/index.html)
 * [UML Diagram](https://github.com/CMPUT301W20T13/SkipTheGas/wiki/UML-Diagram)
 * [Product Backlog](https://github.com/CMPUT301W20T13/SkipTheGas/projects/1)
+* [Test Cases](https://github.com/CMPUT301W20T13/SkipTheGas/tree/master/SkipTheGas/app/src/androidTest/java/com/example/skipthegas)
 * [User Interface Mockups Part4](https://github.com/CMPUT301W20T13/SkipTheGas/wiki/User-Interface-Mockups-Part-4)
 * [Storyboard Sequences](https://github.com/CMPUT301W20T13/SkipTheGas/wiki/User-Interface-Storyboard)
 
