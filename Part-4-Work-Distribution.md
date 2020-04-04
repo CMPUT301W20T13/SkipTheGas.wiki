@@ -40,4 +40,4 @@
 * Fixed Rider Profile view and edit profile pages
 * Implemented Driver Contact Info display by clicking Driver's username
 * Wrote JavaDocs for added files and cleaned up code
-* Wrote test cases for Rider side functionalities
+* Wrote test cases for Project Part 4
