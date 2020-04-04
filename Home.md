@@ -29,7 +29,10 @@
 * [Work Distribution](https://github.com/CMPUT301W20T13/SkipTheGas/wiki/Part-4-Work-Distribution)
 * [TA Feedback](https://github.com/CMPUT301W20T13/SkipTheGas/wiki/TA-Feedback-Part-4)
 * [Sprint Planning and Reviews](https://docs.google.com/document/d/1XxB8C7-2gwT9h5es1WndLhqP8zvROStehZkBxdGN1AE/edit?usp=sharing)
-* [Code Base of Prototype](https://github.com/CMPUT301W20T13/SkipTheGas/tree/master/SkipTheGas/app/src/main/java/com/example/skipthegas)
+* [Code Base of Prototype]
+(https://github.com/CMPUT301W20T13/SkipTheGas/tree/master/SkipTheGas/app/src/main/java/com/example/skipthegas)
+* [JavaDocs](https://rawcdn.githack.com/CMPUT301W20T13/SkipTheGas/8ea9d8cca735f084a4a616970df54d880ec5492d/JavaDocsPart4/index.html)
 * [Product Backlog](https://github.com/CMPUT301W20T13/SkipTheGas/projects/1)
 * [User Interface Mockups Part4](https://github.com/CMPUT301W20T13/SkipTheGas/wiki/User-Interface-Mockups-Part-4)
 * [Storyboard Sequences](https://github.com/CMPUT301W20T13/SkipTheGas/wiki/User-Interface-Storyboard)
+
