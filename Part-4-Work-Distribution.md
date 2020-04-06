@@ -8,7 +8,9 @@
 * Bug Fixes and Support
 
 ### Chris
-* 
+* Assisted with the implementation of the hamburger menu for the Rider-side application
+* Updated the activity wireframes and flowchart
+* Bug fixes
 
 ### Haonan (Anthony)
 * worked with Jun on DriverTripProcessActivity/RiderTripProcessActivity
