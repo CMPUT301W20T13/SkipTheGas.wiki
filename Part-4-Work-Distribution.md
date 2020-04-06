@@ -17,6 +17,7 @@
 * implemented, debugged and fixed QR-code generator on rider side
 * implemented the add tip on QR-code generator
 * set up the driver rating on the rider side so that rider can rate driver after finishing the ride
+* bug fixing
 
 ### Jun
 * Implemented DriverTripProcess and RiderTripProcess.
